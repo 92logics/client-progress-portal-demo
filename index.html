@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modern Client Progress Portal — concept demo by 92 Logics</title>
+<meta name="description" content="Client list, goals, progress notes and an AI draft progress note for service agencies. Concept demo by 92 Logics. Example data only.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept-banner" role="note"><strong>Concept:</strong> modernised replacement for a legacy WebForms screen</div>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="./"><span class="logo" aria-hidden="true">📈</span><span>Client Progress <small>concept demo</small></span></a>
+    <div class="tabs" role="tablist" aria-label="Demo screens">
+      <button type="button" role="tab" id="tab-clients" aria-controls="clients" aria-selected="true" tabindex="0">Clients & progress</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap page-head">
+    <div>
+      <h1>Client progress portal, modernised</h1>
+      <p class="lead">A searchable client list, goals with progress, notes, and an AI draft of a progress summary for staff to review.</p>
+    </div>
+    <span class="chip" title="All names, numbers and records on this page are made up">Example data</span>
+  </div>
+<section class="wrap panel" role="tabpanel" id="clients" aria-labelledby="tab-clients" >
+
+<div class="grid split">
+  <div class="card">
+    <label for="cq" style="margin-top:0">Search clients</label>
+    <input id="cq" type="search" placeholder="Name or programme">
+    <ul class="list" id="clientList" aria-label="Clients" style="margin-top:.5rem"></ul>
+    <p class="small muted"><span class="chip">Example data</span> Fictional clients.</p>
+  </div>
+  <div class="stack">
+    <div class="card">
+      <div class="page-head"><h2 id="clName">Client</h2><span id="clProg" class="badge b-info"></span></div>
+      <div class="grid g3" id="clStats"></div>
+    </div>
+    <div class="card">
+      <h2>Goals</h2>
+      <div id="goals"></div>
+    </div>
+    <div class="grid g2">
+      <div class="card">
+        <h2>Progress notes</h2>
+        <ul class="list" id="notes"></ul>
+        <form id="noteForm"><label for="noteTxt">Add a progress note</label><textarea id="noteTxt"></textarea><button type="submit" class="primary small" style="margin-top:.5rem">Save note</button></form>
+      </div>
+      <div class="card ai">
+        <h2><span class="ai-tag">✦ AI draft</span> Progress note</h2>
+        <p class="small">Drafts a short summary from attendance, goals and recent notes for staff to edit.</p>
+        <button type="button" class="primary small" id="draftBtn">Draft progress note</button>
+        <div id="draftOut" aria-live="polite" style="margin-top:.6rem"></div>
+        <p class="ai-note">Simulated with a template filled from the example records. A staff member reviews every draft before it is shared.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+</section>
+</main>
+<footer class="foot">
+  <p>Concept demo by 92 Logics — <a href="https://www.92logics.com">https://www.92logics.com</a></p>
+  <p class="small">Independent concept with fictional example data. Not affiliated with, and not based on the screens, code or data of, any existing product.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
